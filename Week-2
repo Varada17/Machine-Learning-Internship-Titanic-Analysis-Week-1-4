@@ -1,0 +1,16 @@
+# Machine Learning Internship – Week 2
+
+## Task: Prepare the Data
+
+This folder contains the work completed for Week 2 of the Machine Learning Internship.
+
+### Work Completed
+- Loaded and explored the Titanic dataset.
+- Identified and handled missing values.
+- Converted categorical variables into numerical values using One-Hot Encoding.
+- Standardised numerical features using StandardScaler.
+- Divided the dataset into 80% training data and 20% testing data.
+- Identified the five most important features using Random Forest feature importance.
+
+### Files
+- `ML_Internship_Week2_Prepare_the_Data.ipynb` – Google Colab notebook containing the implementation.
