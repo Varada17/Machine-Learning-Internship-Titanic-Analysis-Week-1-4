@@ -67,3 +67,49 @@ Four visualisations were created:
 ## Conclusion
 
 This project provided practical experience in dataset loading, data inspection, missing-value analysis, descriptive statistics and data visualisation. It helped develop an understanding of how Python libraries can be used to explore datasets and identify meaningful patterns before applying Machine Learning algorithms.
+
+
+---
+
+## Week 2 – Prepare the Data
+
+**Task:** Data Preprocessing and Preparation
+
+In Week 2 of the Machine Learning Internship, I worked on preparing the Titanic dataset for machine learning by applying essential data preprocessing techniques.
+
+### Work Completed
+- Loaded and explored the Titanic dataset using Python.
+- Identified and handled missing values using median and mode imputation.
+- Removed columns with excessive missing values and redundant information.
+- Applied One-Hot Encoding to convert categorical variables into numerical values.
+- Standardised numerical features using StandardScaler.
+- Split the dataset into 80% training data and 20% testing data.
+- Identified the five most important features using Random Forest feature importance.
+
+### Technologies and Libraries
+- Python
+- Pandas
+- NumPy
+- Seaborn
+- Scikit-learn
+- Matplotlib
+
+### Notebook
+`ML_Internship_Week2_Prepare_the_Data.ipynb`
+Google colab: https://colab.research.google.com/drive/1HPGzKm1E5I3LMaPsKGt3z9_BkkbtDyd4?usp=sharing
+---
+
+## Internship Progress
+
+| Week | Assignment | Status |
+|---|---|---|
+| Week 1 | Explore a Dataset – Titanic Dataset Exploration | Completed |
+| Week 2 | Prepare the Data – Data Preprocessing | Completed |
+
+---
+
+## Author
+
+**Varada Ravindra Hartalkar**
+
+Machine Learning Winter Internship
