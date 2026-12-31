@@ -173,3 +173,107 @@ Based on the experimental results, Random Forest was identified as the better-pe
 
 ### Notebook
 [Open Week 3 – Train Two Machine Learning Models in Google Colab](https://colab.research.google.com/drive/1HPGzKm1E5I3LMaPsKGt3z9_BkkbtDyd4?usp=sharing)
+
+## Week 4: Improve and Present
+
+### Objective
+The objective of this task was to improve the best-performing machine learning model from Week 3, compare its performance before and after improvement, identify important features, and present the findings in a simple and understandable manner.
+
+### Baseline Model
+Random Forest Classifier was selected as the baseline model because it performed better than Logistic Regression in Week 3.
+
+**Original Random Forest Results:**
+- Accuracy: 81.56%
+- Precision: 79.03%
+- Recall: 71.01%
+
+### Method 1: Hyperparameter Tuning using GridSearchCV
+
+GridSearchCV was implemented to identify suitable hyperparameter combinations for the Random Forest model.
+
+The following parameters were tested:
+- `n_estimators`: 100, 200, 300
+- `max_depth`: None, 5, 10, 15
+- `min_samples_split`: 2, 5
+- `min_samples_leaf`: 1, 2
+
+Five-fold cross-validation was used with accuracy as the scoring metric.
+
+**Best Parameters:**
+- `n_estimators`: 300
+- `max_depth`: 10
+- `min_samples_split`: 2
+- `min_samples_leaf`: 2
+
+Best cross-validation accuracy: **83.44%**
+
+**Tuned Model Test Results:**
+- Accuracy: 80.45%
+- Precision: 80.36%
+- Recall: 65.22%
+
+The tuned model improved precision slightly but did not improve test accuracy or recall compared with the original Random Forest.
+
+### Method 2: Feature Engineering using FamilySize
+
+A new feature named `FamilySize` was introduced to represent the total number of family members travelling together.
+
+Formula:
+
+`FamilySize = sibsp + parch + 1`
+
+A new Random Forest model was trained using this additional feature.
+
+**Results:**
+- Accuracy: 82.12%
+- Precision: 78.46%
+- Recall: 73.91%
+
+The addition of FamilySize improved test accuracy and recall compared with the original Random Forest model.
+
+### Model Performance Comparison
+
+| Model | Accuracy | Precision | Recall |
+|---|---:|---:|---:|
+| Original Random Forest | 81.56% | 79.03% | 71.01% |
+| GridSearchCV Tuned Model | 80.45% | 80.36% | 65.22% |
+| Random Forest + FamilySize | 82.12% | 78.46% | 73.91% |
+
+### Feature Importance Analysis
+
+Feature importance was extracted from the Random Forest model trained with the FamilySize feature.
+
+The most influential features were:
+
+1. Sex (male)
+2. Fare
+3. Age
+4. Passenger Class
+5. FamilySize
+
+The feature importance scores were visualized using a horizontal bar chart created with Matplotlib.
+
+### Management Summary
+
+The project explored whether passenger information could be used to predict survival in the Titanic disaster. The Random Forest model achieved 81.56% accuracy initially. After adding the FamilySize feature, its accuracy increased to 82.12%.
+
+The analysis showed that sex, fare, age and passenger class were among the most influential features. However, the model is based on historical Titanic data, and its predictions may not generalize to other situations. Accuracy also does not guarantee that every individual prediction is correct.
+
+### Conclusion
+
+Two model-improvement approaches were tested. GridSearchCV did not improve test accuracy, whereas feature engineering using FamilySize increased accuracy from 81.56% to 82.12%.
+
+This task provided practical experience in hyperparameter tuning, feature engineering, model evaluation, feature importance analysis and communicating machine learning results.
+
+### Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Seaborn
+- Scikit-learn
+- Matplotlib
+
+### Google Colab Notebook
+
+[Open Week 4 – Improve and Present](https://colab.research.google.com/drive/1HPGzKm1E5I3LMaPsKGt3z9_BkkbtDyd4)
