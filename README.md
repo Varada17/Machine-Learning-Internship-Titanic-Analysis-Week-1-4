@@ -113,3 +113,63 @@ Google colab: https://colab.research.google.com/drive/1HPGzKm1E5I3LMaPsKGt3z9_Bk
 **Varada Ravindra Hartalkar**
 
 Machine Learning Winter Internship
+
+## Week 3: Train Two Machine Learning Models
+
+### Objective
+The objective of this task was to train two machine learning classification models using the Titanic dataset, evaluate their performance, and compare their results using standard classification metrics.
+
+### Dataset
+- **Dataset:** Titanic Dataset
+- **Source:** Seaborn built-in dataset
+- **Target Variable:** `survived`
+- **Training Records:** 712
+- **Testing Records:** 179
+- **Input Features:** 9
+
+### Data Preparation
+- Loaded the built-in Titanic dataset using Seaborn.
+- Selected relevant input features and the target variable.
+- Handled missing values in the `age` column using the median.
+- Handled missing values in the `embarked` column using the mode.
+- Applied one-hot encoding to categorical features.
+- Split the dataset into 80% training and 20% testing data.
+- Applied StandardScaler to numerical features.
+
+### Machine Learning Models
+
+**1. Logistic Regression**
+- Trained using `LogisticRegression(max_iter=1000)`.
+- Generated predictions on the test dataset.
+- Evaluated using accuracy, precision, recall, confusion matrix and classification report.
+
+**2. Random Forest Classifier**
+- Trained using `RandomForestClassifier(n_estimators=100, random_state=42)`.
+- Generated predictions on the test dataset.
+- Evaluated using the same classification metrics.
+
+### Model Performance Comparison
+
+| Evaluation Metric | Logistic Regression | Random Forest |
+|---|---:|---:|
+| Accuracy | 80.45% | 81.56% |
+| Precision | 78.33% | 79.03% |
+| Recall | 68.12% | 71.01% |
+
+### Results and Conclusion
+Both models successfully completed training and evaluation.
+
+Random Forest achieved better results across all three evaluation metrics, with an accuracy of 81.56%, compared with 80.45% for Logistic Regression.
+
+Based on the experimental results, Random Forest was identified as the better-performing model for this classification task.
+
+### Technologies and Libraries Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Seaborn
+- Scikit-learn
+
+### Notebook
+[Open Week 3 – Train Two Machine Learning Models in Google Colab](https://colab.research.google.com/drive/1HPGzKm1E5I3LMaPsKGt3z9_BkkbtDyd4?usp=sharing)
